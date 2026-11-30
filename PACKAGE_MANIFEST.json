@@ -1,0 +1,125 @@
+{
+  "name": "MiraFriends Server",
+  "version": "3.0.0",
+  "file_count": 21,
+  "all_files_in_zip_root": true,
+  "api_version": "3.0.0",
+  "purpose": "Atualização aditiva do backend 3.0.0; abertura silenciosa do MiraDM pela sessão autenticada do MiraFriends, sem ticket/código; confirmação de senha apenas ao criar conta oficial.",
+  "database_url_changed": false,
+  "jwt_secret_changed": false,
+  "database_migrations": [],
+  "authentication": {
+    "miradm_entry": "silent_session_from_mirafriends",
+    "one_time_ticket": false,
+    "scoped_session_hours": 8,
+    "admin_routes_role_checks": true,
+    "official_account_creation_password_confirmation": true
+  },
+  "files": [
+    {
+      "path": ".env.example",
+      "size_bytes": 763,
+      "sha256": "6ec31b8de01b1cf15050a1e2bf90c93e15a023eb70eef71c242dfbbc6ad11491"
+    },
+    {
+      "path": "ATUALIZACAO_3.0.0.md",
+      "size_bytes": 1960,
+      "sha256": "c5d77d039280d360eef77ae95a76d262307423f9f615cbe5ecdcea52bf27d6bc"
+    },
+    {
+      "path": "ATUALIZACAO_3.0.0_4.3.md",
+      "size_bytes": 3107,
+      "sha256": "93a5e4252f270d8807ca97a9c185a5c05a7d13f087e2885d391e012dee1d9a83"
+    },
+    {
+      "path": "ATUALIZACAO_4.4.4.md",
+      "size_bytes": 763,
+      "sha256": "a37c0e74d39dc50743f97282c82a7cf2bb85a1fb14888e8867ef206726c7753d"
+    },
+    {
+      "path": "DEPLOY_EXISTING_RENDER.md",
+      "size_bytes": 2981,
+      "sha256": "91a1a71b0c0d033af21e20e222928cc102d7df593a38bb365ad24bfd480581fe"
+    },
+    {
+      "path": "Database_Migrations_004_direct_calls.sql",
+      "size_bytes": 1464,
+      "sha256": "ab02e09799aa7e53750157a6857d9f093741c8663aa3a3197a571f5b05704d5d"
+    },
+    {
+      "path": "Database_Migrations_005_profile_media_types.sql",
+      "size_bytes": 219,
+      "sha256": "ef3ef35fc2666102b14231365619c0e3f46f2ea0469ff106834175dd5a71c74f"
+    },
+    {
+      "path": "Database_Migrations_MIGRATION_3_0_0_FULL_FEATURES.sql",
+      "size_bytes": 5300,
+      "sha256": "9aa900d09b9187684cde56ce3b97978f9e5ba1f3ddd4a30c5d4b4a2bf9c1260a"
+    },
+    {
+      "path": "Database_Migrations_README.md",
+      "size_bytes": 691,
+      "sha256": "6c85ace3730a98d560031be3c237b6f0ee8de51311ce13a40bfa0dbf86aee023"
+    },
+    {
+      "path": "MIGRATION_3_0_0_FULL_FEATURES.sql",
+      "size_bytes": 5300,
+      "sha256": "9aa900d09b9187684cde56ce3b97978f9e5ba1f3ddd4a30c5d4b4a2bf9c1260a"
+    },
+    {
+      "path": "README.md",
+      "size_bytes": 7933,
+      "sha256": "a0b55c5aeff2f695aeadffd823721cbf0ca4f20b6657686f58bdc3282322569b"
+    },
+    {
+      "path": "RECURSOS_3.0.0.md",
+      "size_bytes": 1475,
+      "sha256": "ef26d1641cfa11ca0455bf902a0a72e3b5b516ff7940a80b4ca554fcaa17b343"
+    },
+    {
+      "path": "RELATORIO.md",
+      "size_bytes": 6950,
+      "sha256": "19d7c5a015a86a111c080fa87acc2bbab293d19e7331a9fcb38a3da57fe49747"
+    },
+    {
+      "path": "VERSION",
+      "size_bytes": 6,
+      "sha256": "2985be8b28d3ade858e8d8fb4bc22f565b1bf6020dff982dce141f7721b9999c"
+    },
+    {
+      "path": "media-pipeline.js",
+      "size_bytes": 4403,
+      "sha256": "0d4023c3e40157469b326a6037ab4012ffcf6c8905f0a92593cbc964411a2a37"
+    },
+    {
+      "path": "media-pipeline.test.js",
+      "size_bytes": 2446,
+      "sha256": "0816fb8198d069a7d8349b45e0ab88d08fce1c7700a96839efc502895e191c14"
+    },
+    {
+      "path": "package.json",
+      "size_bytes": 793,
+      "sha256": "6f985c6fd5d299bb608ba0b1f29dde5a33e717364daddf7b4c00ee797067201e"
+    },
+    {
+      "path": "patch_full_backend.py",
+      "size_bytes": 42342,
+      "sha256": "f7ab33ba7fbbf1c52c47719dfca320b0f0cac7d66d035eaa29c84da8c652624b"
+    },
+    {
+      "path": "schema.sql",
+      "size_bytes": 23812,
+      "sha256": "5ba5186b69b88d90e1beb704323226a93a8b1e89e6d5c386c5ac2cbe63293f82"
+    },
+    {
+      "path": "server.js",
+      "size_bytes": 190900,
+      "sha256": "97e105dd43f951356cc91c4d45af2857f6e05be82a267e666f093988fdc5199a"
+    },
+    {
+      "path": "tests.js",
+      "size_bytes": 16545,
+      "sha256": "24143aa3ed107613ed014f3ebd1de5aaeb703522e72f2861f67be726dcecb84a"
+    }
+  ]
+}
